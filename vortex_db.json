@@ -1,26 +1,10 @@
 {
-  "sistema": "VORTEX_v4.1",
-  "hardware": "Xiaomi_Redmi_A3x",
-  "modulos_ativos": {
-    "opt_touch": {
-      "status": "ativo_bashrc",
-      "caminho": "$PREFIX/opt/sistema_comercial/opt_touch.sh",
-      "aceleracao_x11": true
-    }
+  "timestamp": "2026-11-15T17:11:20Z",
+  "node": "Mestre Termux",
+  "storage": {
+    "prefix_total_mb": "",
+    "prefix_free_mb": "",
+    "prefix_used_percent": ""
   },
-  "adf_rules": [
-    {
-      "id": "ADF-VORTEX-001",
-      "rule": "Ata de confirmacao obrigatoria para todo material audiovisual/link",
-      "active": true
-    }
-  ],
-  "media_logs": [
-    {
-      "video_id": "V_xCHwFHe_Y",
-      "title": "Como a Intelig\u00eancia Artificial Realmente Aprende?",
-      "timestamp": "2026-11-15T12:17:57.701449",
-      "status": "INTEGRADO"
-    }
-  ]
+  "status": "synchronized_dual_face"
 }
