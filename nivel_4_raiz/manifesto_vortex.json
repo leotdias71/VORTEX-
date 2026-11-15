@@ -1,0 +1,11 @@
+{
+  "sistema": "Vortex",
+  "versao": "4.0",
+  "diretorio_base": "$PREFIX/opt/sistema_comercial/",
+  "agentes": {
+    "raiz": "Meta-Agente Raiz (Nivel 4)",
+    "ramos_p3": ["AC", "APDVE", "AOSTJ"],
+    "ramos_p2": ["AEO"],
+    "folhas_p1": ["ARA"]
+  }
+}

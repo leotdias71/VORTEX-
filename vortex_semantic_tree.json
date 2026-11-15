@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-11-08 13:11:37",
+  "arvore_status": "INTEGRA",
+  "dependencias": [
+    "vortex_db.json",
+    "vortex_ultimate_bundle.py"
+  ],
+  "nos_conectados": 7
+}

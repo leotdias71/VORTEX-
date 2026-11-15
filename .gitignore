@@ -1,0 +1,17 @@
+*.log
+*.tmp
+*.bak
+*.mp3
+*.wav
+*.ogg
+*.m4a
+*.mp4
+*.zip
+*.tar.gz
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+__pycache__/
+.venv/
+venv/
+node_modules/

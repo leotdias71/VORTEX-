@@ -1,0 +1,16 @@
+{
+    "origen": "HYPERION_CORE",
+    "protocolos_ativos": {
+        "PERFIL": "Leonardo - 54 anos - Suporte Neurodivergente",
+        "08:00": "1 caps Complexo B + Eletrólitos (Sal Marinho Integral na água)",
+        "14:00": "1 caps Magnésio L-Treonato (Foco e Densidade Sináptica)",
+        "REFEICOES": "2 a 3 caps Ômega-3 (Proteção de Membrana / Neuroproteção)",
+        "21:00": "1 caps Magnésio L-Treonato (Estabilização e Repouso)"
+    },
+    "vias_celulares": [
+        "AMPK_ACT",
+        "SIRT_GEN",
+        "SENO_CLR",
+        "BIO_INTEGRA"
+    ]
+}

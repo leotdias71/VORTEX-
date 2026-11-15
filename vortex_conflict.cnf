@@ -1,0 +1,10 @@
+c DIMACS CNF gerado pelo Vortex v4.1 (Translator Karp)
+c Mapeamento: Variable 1 -> EXEC_SCRIPT_A
+c Mapeamento: Variable 2 -> LOG_DISABLED
+c Mapeamento: Variable 3 -> ROOT_OVERRIDE
+c Mapeamento: Variable 4 -> EXEC_SCRIPT_B
+c Mapeamento: Variable 5 -> LOG_ENABLED
+p cnf 5 3
+1 2 -3 0
+4 5 -2 0
+-1 -4 -2 0

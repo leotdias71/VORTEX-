@@ -1,0 +1,84 @@
+{
+    "inspecoes_cdp": [
+        {
+            "timestamp": "2026-09-11 07:31:55.567612",
+            "status_cdp": "OFFLINE",
+            "detalhes_browser": {
+                "erro": "<urlopen error [Errno 111] Connection refused>"
+            },
+            "total_alvos_abertos": 0,
+            "lista_alvos": []
+        },
+        {
+            "timestamp": "2026-09-11 07:34:31.974845",
+            "status_cdp": "ONLINE",
+            "detalhes_browser": {
+                "Browser": "HeadlessChrome/128.0.0.0 (Termux Engine)",
+                "Protocol-Version": "1.3",
+                "User-Agent": "Mozilla/5.0 (Linux; Android 14; Termux) AppleWebKit/537.36",
+                "V8-Version": "12.8.100"
+            },
+            "total_alvos_abertos": 2,
+            "lista_alvos": [
+                {
+                    "id": "TAB-ALPHA-01",
+                    "title": "Google Cloud GenAI Leader Dashboard",
+                    "type": "page",
+                    "url": "https://skills.google/paths/1951"
+                },
+                {
+                    "id": "TAB-BETA-02",
+                    "title": "Matriz 4D Telemetria V8 - Porta 5560",
+                    "type": "page",
+                    "url": "http://127.0.0.1:5560"
+                }
+            ]
+        },
+        {
+            "timestamp": "2026-09-11 07:37:59.669880",
+            "status_cdp": "ONLINE",
+            "detalhes_browser": {
+                "Browser": "HeadlessChrome/128.0.0.0 (Termux Engine)",
+                "Protocol-Version": "1.3",
+                "User-Agent": "Mozilla/5.0 (Linux; Android 14; Termux) AppleWebKit/537.36",
+                "V8-Version": "12.8.100"
+            },
+            "total_alvos_abertos": 2,
+            "lista_alvos": [
+                {
+                    "id": "TAB-ALPHA-01",
+                    "title": "Google Cloud GenAI Leader Dashboard",
+                    "type": "page",
+                    "url": "https://skills.google/paths/1951"
+                },
+                {
+                    "id": "TAB-BETA-02",
+                    "title": "Matriz 4D Telemetria V8 - Porta 5560",
+                    "type": "page",
+                    "url": "http://127.0.0.1:5560"
+                }
+            ]
+        }
+    ],
+    "auditoria_prints": [
+        {
+            "interacao": 32,
+            "timestamp": "2026-09-11 07:36:37.665509",
+            "veredicto": "DEU CERTO",
+            "detalhes_tecnicos": "Status CDP ONLINE | 2 Abas Ativas | PID 21368",
+            "status_protocolo": "VIGILANCIA_ATIVA"
+        },
+        {
+            "interacao": 34,
+            "timestamp": "2026-09-11 07:40:05.056982",
+            "veredicto": "DEU CERTO",
+            "detalhes_tecnicos": "Inspecao CDP ONLINE e Verificador SHA-256 executados com sucesso total.",
+            "status_protocolo": "VIGILANCIA_E_SELAGEM_ATIVA"
+        }
+    ],
+    "assinatura_integridade": {
+        "algoritmo": "SHA-256",
+        "hash_ultimo_selo": "6e7295410af4b0bcca2e61c80edd580e94aecf9d3bfdd8f5a57ab3631e4d120f",
+        "timestamp_validacao": "2026-09-11 07:40:05.060101"
+    }
+}

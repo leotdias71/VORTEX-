@@ -1,0 +1,17 @@
+{
+  "ssn_header": {
+    "node_id": "dd0cbcb9-9851-5e7e-b980-046ed46e3b53",
+    "timestamp": "2026-11-08T14:27:04.742561",
+    "agent_owner": "NIVEL_4_GEMINI",
+    "checksum": "a25b2f7c5b4c8507e3c808b41bac628db98cebf0e8a9607493e7daeb097417fd",
+    "protocol": "VORTEX_V4.1_CASCADE"
+  },
+  "payload_data": {
+    "vetor_ativo": "AEO_OPTIMIZE",
+    "estado_sistema": "SINCRONIZADO"
+  },
+  "persistence": {
+    "target_directory": "/data/data/com.termux/files/usr/opt/sistema_comercial/states",
+    "status": "COMMITTED"
+  }
+}

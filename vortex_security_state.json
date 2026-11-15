@@ -1,0 +1,18 @@
+{
+    "engine": "VORTEX_MOBILE_STANDALONE_V5",
+    "timestamp": "2026-09-20T01:07:48.059315",
+    "dispositivo": "SMARTPHONE_ANDROID_TERMUX",
+    "hardware_necessario": "100% CELULAR (SEM COMPUTADOR)",
+    "otimizacoes_mobile": {
+        "wake_lock": "ATIVADO_COM_SUCESSO",
+        "interface_loopback": "127.0.0.1 (Localhost Android)",
+        "porta_servidor": 8080,
+        "compatibilidade_teclado": "TOUCH_NUMERIC_CLI"
+    },
+    "instrucoes_acesso_celular": {
+        "passo_1": "Inicie o servidor pelo menu ou comando python3",
+        "passo_2": "Abra o Chrome/Firefox no próprio celular",
+        "passo_3": "Acesse http://localhost:8080/dashboard"
+    },
+    "status_geral": "AMBINETE_MOBILE_PRONTO_E_OTIMIZADO"
+}

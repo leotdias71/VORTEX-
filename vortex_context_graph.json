@@ -1,0 +1,20 @@
+{
+  "engine": "Vortex_PECV_v4.1",
+  "updated_at": "2026-11-01T14:27:05.677842Z",
+  "hierarchy": {
+    "NIVEL_4": "Orquestra\u00e7\u00e3o Global e \u00c1rvore Sem\u00e2ntica",
+    "NIVEL_3": "AC, APDVE, AOSTJ e M\u00f3dulo PECV",
+    "NIVEL_2": "AEO (Otimiza\u00e7\u00e3o e Compila\u00e7\u00e3o)",
+    "NIVEL_1": "ARA (Varredura e Muta\u00e7\u00e3o)"
+  },
+  "cloned_window_state": {
+    "source_window": "Adjacent_Context_Window",
+    "active_protocol": "PECV_VORTEX_4.1",
+    "agents_assigned": [
+      "NIVEL_4_RAIZ",
+      "NIVEL_3_AC_APDVE"
+    ]
+  },
+  "persistence_route": "/data/data/com.termux/files/usr/opt/sistema_comercial",
+  "status": "CLONED_AND_INTEGRATED"
+}

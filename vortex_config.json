@@ -1,0 +1,6 @@
+{
+  "sistema": "Vortex",
+  "versao": "4.1",
+  "status": "ACTIVE_SYNC",
+  "caminho_persistencia": "$PREFIX/opt/sistema_comercial/"
+}

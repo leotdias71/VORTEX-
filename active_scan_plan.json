@@ -1,0 +1,12 @@
+{
+    "mission_id": "VORTEX-HUNT-20261113-205514",
+    "target": "127.0.0.1 (Authorized Lab)",
+    "status": "ARMED_AND_READY",
+    "modules_mapped": [
+        "Passive Reconnaissance",
+        "TCP Port & Banner Enumeration",
+        "Vulnerability Signature Matching",
+        "Infrastructure Telemetry Audit"
+    ],
+    "safety_scope": "LOCAL_LAB_AUTHORIZED"
+}

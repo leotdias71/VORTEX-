@@ -1,0 +1,17 @@
+{
+  "header": {
+    "system": "VORTEX_v4.1",
+    "source_level": "LEVEL_1_ARA",
+    "target_level": "LEVEL_4_GEMINI",
+    "timestamp": 1761328000
+  },
+  "execution_context": {
+    "persistence_path": "$PREFIX/opt/sistema_comercial/",
+    "active_module": "vortex_telemetry",
+    "status": "COMPLETED"
+  },
+  "telemetry": {
+    "open_ports_count": 0,
+    "execution_time_ms": 1420
+  }
+}

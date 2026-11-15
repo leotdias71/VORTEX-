@@ -1,0 +1,26 @@
+{
+  "versao_arquitetura": "Vortex v4.1",
+  "data_inicializacao": "$(date -u +'%Y-%m-%dT%H:%M:%SZ')",
+  "arvore_semantica": {
+    "nivel_1_ara": [
+      {"id": 1, "nome": "Networking", "foco": "L3/L4, IP, DNS, Portas"},
+      {"id": 2, "nome": "Scripting", "foco": "Automação Bash e Python"},
+      {"id": 3, "nome": "OSINT", "foco": "Coleta passiva e footprinting"}
+    ],
+    "nivel_2_aeo": [
+      {"id": 4, "nome": "Web Exploitation", "foco": "OWASP Top 10 e validação"},
+      {"id": 5, "nome": "Cryptography", "foco": "Análise de algoritmos e hashes"},
+      {"id": 9, "nome": "Steganography", "foco": "Análise de ocultação em arquivos"}
+    ],
+    "nivel_3_apdve_aostj": [
+      {"id": 6, "nome": "Reverse Engineering", "foco": "Desmontagem e binários"},
+      {"id": 7, "nome": "Binary Exploitation", "foco": "Análise de memória"},
+      {"id": 8, "nome": "Credential Attacks", "foco": "Entropia e vazamentos"}
+    ],
+    "nivel_4_orquestracao": [
+      {"id": 10, "nome": "Digital Forensics", "foco": "Análise pós-incidente e artefatos"},
+      {"id": 11, "nome": "Social Engineering", "foco": "Vetor humano e conscientização"},
+      {"id": 12, "nome": "Post-Exploitation", "foco": "Mapeamento MITRE ATT&CK"}
+    ]
+  }
+}

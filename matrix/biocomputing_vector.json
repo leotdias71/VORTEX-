@@ -1,0 +1,15 @@
+{
+  "node_id": "organoid_intelligence_cortical_labs",
+  "category": "hybrid_computing",
+  "vectors": {
+    "energy_efficiency": 0.982,
+    "adaptive_learning": 0.945,
+    "hardware_integration": 0.891
+  },
+  "sources": [
+    "Cortical_Labs_CL1",
+    "DishBrain_MEA_Framework",
+    "Neuron_Data_Center_Singapore_Tests"
+  ],
+  "agent_hierarchy_validation": "APDVE_Level_3"
+}

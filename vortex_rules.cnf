@@ -1,0 +1,9 @@
+c DIMACS CNF gerado pelo Vortex v4.1 (Translator Karp)
+c Mapeamento: Variable 1 -> AC_GRANTED
+c Mapeamento: Variable 2 -> AOSTJ_VALID
+c Mapeamento: Variable 3 -> APDVE_LOG_OK
+c Mapeamento: Variable 4 -> TERMUX_EXEC
+c Mapeamento: Variable 5 -> ROOT_OVERRIDE
+p cnf 5 2
+1 -2 3 0
+2 4 -5 0

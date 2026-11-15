@@ -1,0 +1,9 @@
+# Nmap 7.99 scan initiated Wed Sep 23 22:18:27 2026 as: /data/data/com.termux/files/usr/bin/nmap -p- --open -sV -T4 -Pn -oN nmap_detalhado.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.012s latency).
+Not shown: 65534 closed tcp ports (conn-refused)
+PORT      STATE SERVICE VERSION
+41255/tcp open  unknown
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Sep 23 22:24:20 2026 -- 1 IP address (1 host up) scanned in 353.83 seconds

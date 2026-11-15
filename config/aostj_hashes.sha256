@@ -1,0 +1,14 @@
+c1af83a846e45860a4d9d2fd58e1324679880056a6a78a7088fd2578330e3b0a  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/aostj_sec.sh
+fd5bf251d44a98b05369a39e047b715b9a948f9974026fcad0e4d30f82a081b1  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/apdve_audit.sh
+228dce09e023a0bf0ebf56d26007ff6ef6ad4864154e7d6877680f78358be7c1  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/bridge_agent.py
+075a2c40afa7170ada021f676cf53b9211c99677a80426c0e4a92072ed00f73b  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/daemon_manager
+00489725f17a19d7266364b66d1f112daff54dfd3f8414975aac921abdc081d6  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/dashboard_engine
+b7b9c6d84e54255476c64e5f5f71b764b43dff7e92a2c75d0fd037ce86d7f868  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/https_server
+c354ef7765141a44ff7e6221631285086844a051749f6e23dd76ad4d9f14b3a7  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/media_pipeline.sh
+5720476117c18fc32953959031b46b05747273f0e8b9d5525bfd0f6cc7c3958e  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/sha256_engine
+c23b77bc7249e69d43454c99a73422c8a1078cddceac10ad30e99f5634ce36d3  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/vortex_elite_scanner.py
+493d828a2be892a3814bd4ced45d03c28970f87d24f54f762fa3637bc26fe0fc  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/vortex_exec.sh
+054b1c8dc178764d6be0c36dcb81a4ff5cc01b900bf3ef8dc4227d898bd0dadf  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/vortex_init.py
+64d35d0168975fbd087657b6c6ab64aa1c88992ce72d769f5beae39dc42ab737  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/vortex_scanner.py
+a4a849b99cf8a1a6d5321753676c0ad13446e90d0111bcb4d1d2518f858b0d00  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/vortex_termux_banner.py
+7ab82bf89c74911b48c8fb95ad51f7ad6fffa48b497b115583a1862b1a9a38b6  /data/data/com.termux/files/usr/opt/sistema_comercial/bin/web_server

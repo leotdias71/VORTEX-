@@ -1,0 +1,18 @@
+{
+  "ssn_header": {
+    "node_id": "e49d6f43-ac55-5ef7-bacc-57b34445198e",
+    "timestamp": "2026-11-08T14:54:40.138662",
+    "agent_owner": "NIVEL_4_GEMINI",
+    "checksum": "70bfdcb54e7ae0416143105e2b166eccf3efe16e4dc8a6b3cab1d3f32972908f",
+    "protocol": "VORTEX_V4.1_LOCAL_STANDALONE"
+  },
+  "payload_data": {
+    "modulo": "SSN_CORE",
+    "ambiente": "TERMUX_STANDALONE",
+    "status": "ATIVO"
+  },
+  "persistence": {
+    "target_directory": "/data/data/com.termux/files/usr/opt/sistema_comercial/states",
+    "status": "COMMITTED"
+  }
+}

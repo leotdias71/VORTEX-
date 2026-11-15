@@ -1,0 +1,15 @@
+{
+    "ecosystem": "Eco Vortex v4.1",
+    "timestamp": "2026-11-14T18:57:26.430036",
+    "node_termux": "active_light_persistence",
+    "node_colab": "assigned_heavy_ml_training",
+    "repository": "leotdias71/VORTEX-",
+    "architectures_queued": [
+        "Perceptron",
+        "MLP",
+        "CNN",
+        "ResNet",
+        "Transformer",
+        "Mamba"
+    ]
+}

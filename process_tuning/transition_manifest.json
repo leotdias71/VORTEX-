@@ -1,0 +1,7 @@
+{
+    "status": "APPLIED",
+    "module": "Process & Part Lines Acceleration",
+    "scheduler_optimized": true,
+    "cpu_governor": "performance",
+    "context_switch_optimized": true
+}

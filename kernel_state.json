@@ -1,0 +1,9 @@
+{
+  "sistema": "Vortex",
+  "versao": "4.1",
+  "ciclo_resposta": 4,
+  "persistencia_inter_sessoes": "ativa",
+  "caminho_persistencia": "$PREFIX/opt/sistema_comercial/",
+  "sincronizacao_janelas": true,
+  "ultima_pergunta_proposta": "Deseja integrar este módulo de benchmarking a uma rotina daemon automatizada no Termux (TERMUX), que monitora o diretório $PREFIX/opt/sistema_comercial/ e compacta via zstd em segundo plano qualquer arquivo gerado acima de 50MB, auditando o hash SHA-256 em tempo real?"
+}

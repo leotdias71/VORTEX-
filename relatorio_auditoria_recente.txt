@@ -1,0 +1,17 @@
+====================================================================
+URL / ALVO                     | FIGURA          | DIAGNÓSTICO / AÇÃO
+====================================================================
+...//kwai-video.com/p/4CuGPuqT | Fortuna Minor   | Sucesso
+...//kwai-video.com/p/H7SCSGE8 | Via             | Mudança
+...//kwai-video.com/p/PrjfCCuf | Caput Draconis  | Entrada
+...//kwai-video.com/p/iJCAACiZ | Cauda Draconis  | Descarte
+.../kwai-video.com/p/DcoC0DVQv | Via             | Mudança
+====================================================================
+====================================================================
+URL / ALVO                     | FIGURA          | DIAGNÓSTICO / AÇÃO
+====================================================================
+09142ef8d0e742f5               | Conjunctio      | Auditoria
+cec75b5ad6af5bad               | Puer            | Teste Carga
+4fe0d941d56c163d               | Fortuna Minor   | Validação
+258ae426be55bcca               | Tristitia       | Análise
+====================================================================

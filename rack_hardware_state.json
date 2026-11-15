@@ -1,0 +1,12 @@
+{
+    "timestamp": "2026-11-13 13:03:21.197440",
+    "sensor_protocol": "SNMPv3 / Modbus TCP",
+    "rack_metrics": {
+        "temperatura_celsius": 34.48,
+        "umidade_relativa_pct": 45.6,
+        "tensao_volts": 221.6,
+        "corrente_amperes": 14.65,
+        "consumo_estimado_kwh": 3.25
+    },
+    "alerta_critico": false
+}
