@@ -1,0 +1,16 @@
+{
+  "snapshot_id": "snap_20261123T000344Z_1795392224",
+  "timestamp_utc_iso": "20261123T000344Z",
+  "timestamp_epoch": 1795392224,
+  "diretorio_snapshot": "/data/data/com.termux/files/usr/opt/sistema_comercial/snapshots/snap_20261123T000344Z_1795392224",
+  "arquivos_arquivados": {
+    "vortex_db": {
+      "arquivo": "vortex_db.json",
+      "tamanho_bytes": 273,
+      "sha256": "50b263a02f9c4b60b88f6010c47b94f40e6d1bfd4bfd23844a3d875b11c44430"
+    }
+  },
+  "arquivos_ausentes": [
+    "sintese_sem_perda.vortex.bin"
+  ]
+}

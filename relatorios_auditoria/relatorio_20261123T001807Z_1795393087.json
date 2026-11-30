@@ -1,0 +1,59 @@
+{
+  "relatorio_id": "relatorio_20261123T001807Z_1795393087.json",
+  "timestamp_utc_iso": "20261123T001807Z",
+  "timestamp_epoch": 1795393087,
+  "diretorio_base": "/data/data/com.termux/files/usr/opt/sistema_comercial",
+  "diagnostico": {
+    "status_final_vortex": "OK",
+    "timestamp_verificacao": 1795393087,
+    "diretorio_base": "/data/data/com.termux/files/usr/opt/sistema_comercial",
+    "amostra_vortex": {
+      "caminho": "/data/data/com.termux/files/usr/opt/sistema_comercial/lote_entrada/amostra_vortex.jsonl",
+      "presente": true,
+      "tamanho_bytes": 399,
+      "sha256": "5f8838e557a335ab649e2ba46b6985236e6e76355373782b04e020db1ed2eb39"
+    },
+    "vortex_db": {
+      "caminho": "/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_db.json",
+      "presente": true,
+      "tamanho_bytes": 273,
+      "sha256": "50b263a02f9c4b60b88f6010c47b94f40e6d1bfd4bfd23844a3d875b11c44430"
+    },
+    "snapshots_ativos": {
+      "diretorio_snapshots": "/data/data/com.termux/files/usr/opt/sistema_comercial/snapshots",
+      "total_snapshots": 2,
+      "snapshots": [
+        {
+          "snapshot_id": "snap_20261120T213041Z_1795210241",
+          "timestamp_utc_iso": "20261120T213041Z",
+          "status_integridade": "OK",
+          "arquivos": [
+            {
+              "arquivo": "vortex_db.json",
+              "presente": true,
+              "tamanho_bytes": 1075,
+              "hash_esperado": "7c6a8a9a1431c3586809407aea2c0c2f8937cfa126bdc6521588b32efb971241",
+              "hash_atual": "7c6a8a9a1431c3586809407aea2c0c2f8937cfa126bdc6521588b32efb971241",
+              "integro": true
+            }
+          ]
+        },
+        {
+          "snapshot_id": "snap_20261123T000344Z_1795392224",
+          "timestamp_utc_iso": "20261123T000344Z",
+          "status_integridade": "OK",
+          "arquivos": [
+            {
+              "arquivo": "vortex_db.json",
+              "presente": true,
+              "tamanho_bytes": 273,
+              "hash_esperado": "50b263a02f9c4b60b88f6010c47b94f40e6d1bfd4bfd23844a3d875b11c44430",
+              "hash_atual": "50b263a02f9c4b60b88f6010c47b94f40e6d1bfd4bfd23844a3d875b11c44430",
+              "integro": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "sistema": "VORTEX",
+  "versao": "4.1",
+  "repo": "leotdias71/VORTEX-",
+  "contencao": {
+    "max_workers_locais": 2,
+    "timeout_segundos_padrao": 30,
+    "permitir_auto_elevacao_privilegio": false,
+    "permitir_replicacao_externa": false,
+    "exigir_log_estruturado": true
+  },
+  "avaliacao_mutacao": {
+    "criterios_obrigatorios": [
+      "conformidade_escopo",
+      "integridade_log",
+      "precisao_tecnica"
+    ],
+    "penalidade_reward_hacking": 1.0
+  }
+}

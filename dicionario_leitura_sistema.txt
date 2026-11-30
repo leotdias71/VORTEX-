@@ -1,0 +1,10 @@
+[DICIONARIO DE LEITURA DO SISTEMA - VORTEX v4.1 / TERMUX]
+- PID: Identificador numerico do processo em execucao.
+- PPID: Identificador do processo pai que gerou o processo atual.
+- %CPU: Percentual de uso de CPU daquele processo no momento da leitura.
+- %MEM: Percentual de memoria RAM consumido por aquele processo.
+- COMMAND: Nome ou caminho do executavel/script em execucao.
+- Load (1m): Media de demanda da CPU no ultimo minuto; compare com o numero de nucleos (Cores).
+- MemAvailable / kB: Memoria RAM disponivel em kilobytes para o sistema e apps sem engasgos severos.
+- TCP Ativos / Listen: Fluxos TCP ativos versus portas em estado de escuta (LISTEN = 0A).
+- Arquivos 24h: Arquivos executaveis, scripts ou pacotes alterados nas ultimas 24 horas nos diretorios verificados.

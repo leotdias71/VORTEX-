@@ -1,0 +1,15 @@
+{
+  "schema_version": "VORTEX-AEO-1.0",
+  "exported_at_utc": "2026-11-21T17:03:18.278474+00:00",
+  "source_agent": "TERMUX_NIVEL_3_AOSTJ_APDVE",
+  "target_agent": "GOOGLE_COLAB_NIVEL_2_AEO",
+  "metrics": {
+    "total_recorded_incidents": 0,
+    "active_blocked_ips_count": 0,
+    "total_blacklist_entries": 0,
+    "average_incident_risk_score": 0.0
+  },
+  "active_blocked_ips": {},
+  "recent_incidents": [],
+  "last_aostj_audit": {}
+}

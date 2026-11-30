@@ -1,0 +1,7 @@
+=== VORTEX v4.1 | SUMARIO EXECUTIVO (BLOCOS 1 A 10) ===
+Data UTC: 2026-11-21T02:49:38.403564+00:00
+Blocos: 1_a_10
+Diagnostico APDVE: NAO_EXECUTADO
+Postura defensiva: ATENCAO_REQUER_REVISAO
+Parecer Bloco 10: /data/data/com.termux/files/usr/opt/sistema_comercial/eco_vortex_replica_bloco10/parecer_replica_e_postmortem_bloco10.json
+Parecer Postura: /data/data/com.termux/files/usr/opt/sistema_comercial/postura_defensiva/parecer_postura_defensiva.json

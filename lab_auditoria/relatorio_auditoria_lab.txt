@@ -1,0 +1,14 @@
+=== VORTEX v4.1 | LABORATORIO PASSO A PASSO DE AUDITORIA (APDVE / AOSTJ) ===
+Data UTC: 2026-11-20T14:09:44Z
+Diretorio alvo do lab: /data/data/com.termux/files/usr/opt/sistema_comercial/lab_auditoria/alvo_simulado
+
+--- [Passo 2] Arquivos e diretorios ocultos (iniciados por '.') no alvo ---
+   651808      4 -rw-------   1 u0_a213  u0_a213        79 Nov 20 11:09 /data/data/com.termux/files/usr/opt/sistema_comercial/lab_auditoria/alvo_simulado/.config_oculta_lab
+
+--- [Passo 3] Auditoria de permissoes e possiveis exposicoes no alvo ---
+.rw------- 79 u0_a213 20 Nov 11:09 .config_oculta_lab
+.rw-rw-rw- 46 u0_a213 20 Nov 11:09 config_servico.conf
+
+--- [Passo 4] Geracao de hashes SHA-256 do cenario de laboratorio ---
+9e1f769abd66f35a97231c631b885c99c136e1c5f4b1e3bede4976f0bf505c56  /data/data/com.termux/files/usr/opt/sistema_comercial/lab_auditoria/alvo_simulado/config_servico.conf
+8a969239cf50aacab959766ca585a35bc40000a105c29c7dfbcd3c14648a8d35  /data/data/com.termux/files/usr/opt/sistema_comercial/lab_auditoria/alvo_simulado/.config_oculta_lab

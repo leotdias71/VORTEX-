@@ -1,0 +1,9 @@
+{
+  "protocolo": "VORTEX-v4.1-TURBO-BUS",
+  "ambiente": "TERMUX",
+  "caminho_persistencia": "/data/data/com.termux/files/usr/opt/sistema_comercial",
+  "ultimo_comando_disparado": "S",
+  "ultimo_disparo_epoch": 1795884598,
+  "ultimo_disparo_fifo_direto": false,
+  "fila_comandos_jsonl": "/data/data/com.termux/files/usr/opt/sistema_comercial/fila_comandos_vortex.jsonl"
+}

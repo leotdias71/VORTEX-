@@ -1,0 +1,30 @@
+{
+  "sistema": "VORTEX",
+  "versao": "4.1",
+  "operador": "Leonardo Teodoro Dias",
+  "ambiente_local": "Termux - Xiaomi Redmi A3x",
+  "diretorio_base": "$PREFIX/opt/sistema_comercial/",
+  "etapa_atual": "Auditoria passiva concluida para example.com",
+  "regras_ativas": [
+    "Explicar toda sigla e termo tecnico entre parenteses",
+    "Um unico vetor tecnico por ciclo",
+    "Codigos sempre ao final da resposta"
+  ],
+  "ultimo_resultado": "Ambiente inicializado com sucesso",
+  "historico_execucoes": [
+    {
+      "timestamp_utc": "2026-11-20T12:05:59.821768+00:00",
+      "alvo": "example.com",
+      "ip_resolvido": "104.20.23.154",
+      "http_status": 200,
+      "headers_relevantes": {
+        "Server": "cloudflare"
+      },
+      "erro": null
+    }
+  ],
+  "resposta_seq": 16,
+  "ultimo_lab_auditoria_utc": "2026-11-20T14:09:44Z",
+  "relatorio_lab_auditoria": "/data/data/com.termux/files/usr/opt/sistema_comercial/lab_auditoria/relatorio_auditoria_lab.txt",
+  "alvo_lab_isolado": "/data/data/com.termux/files/usr/opt/sistema_comercial/lab_auditoria/alvo_simulado"
+}

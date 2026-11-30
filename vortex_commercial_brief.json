@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-11-20T19:54:08.163718",
+  "system": "Vortex",
+  "persistence_path": "/data/data/com.termux/files/usr/opt/sistema_comercial",
+  "risk_score_0_100": 0,
+  "risk_tier": "BAIXO",
+  "summary": {
+    "total_access_tests": 0,
+    "potential_access_flaws": 0,
+    "port_findings_count": 0
+  },
+  "access_flaw_items": [],
+  "port_findings": []
+}

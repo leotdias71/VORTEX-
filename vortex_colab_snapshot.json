@@ -1,0 +1,17 @@
+{
+  "origem": "TERMUX_NIVEL_3",
+  "destino": "GOOGLE_COLAB_AEO_NIVEL_2",
+  "gerado_em": "2026-11-24T15:10:00.632586+00:00",
+  "sha256_integridade": "79ED8E2F4C80D1AB5C4C703F10ED1490514964FB7D23183C0F34B33D065ED468",
+  "total_sigilos": 0,
+  "total_eventos_auditoria": 0,
+  "dados": {
+    "sistema": "Vortex",
+    "versao": "4.1",
+    "ambiente": "TERMUX",
+    "modulo": "mapa_caminhos_vortex",
+    "timestamp": "2026-11-22T19:46:48-03:00",
+    "caminhos_verificados": 8,
+    "log_referencia": "/data/data/com.termux/files/usr/opt/sistema_comercial/mapa_caminhos.log"
+  }
+}

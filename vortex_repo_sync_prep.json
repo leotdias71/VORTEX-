@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-11-21T11:43:33.226288",
+  "ecosystem": "V",
+  "repository_target": "leotdias71/VORTEX-",
+  "persistence_path": "/data/data/com.termux/files/usr/opt/sistema_comercial",
+  "html_validation": {
+    "exists": true,
+    "valid_structure": true,
+    "size_bytes": 1888
+  },
+  "artifacts": [
+    {
+      "file": "http_headers_audit.py",
+      "path": "/data/data/com.termux/files/usr/opt/sistema_comercial/http_headers_audit.py",
+      "exists": true,
+      "size_bytes": 2809,
+      "sha256": "62ff1a047f6d677b8e705ee6588c29ddb5699388d39ed3be2a297a0867d38964"
+    },
+    {
+      "file": "run_headers_from_file.py",
+      "path": "/data/data/com.termux/files/usr/opt/sistema_comercial/run_headers_from_file.py",
+      "exists": false,
+      "size_bytes": 0,
+      "sha256": null
+    },
+    {
+      "file": "proto_audit_probe.py",
+      "path": "/data/data/com.termux/files/usr/opt/sistema_comercial/proto_audit_probe.py",
+      "exists": false,
+      "size_bytes": 0,
+      "sha256": null
+    },
+    {
+      "file": "vortex_integrate_all.py",
+      "path": "/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_integrate_all.py",
+      "exists": false,
+      "size_bytes": 0,
+      "sha256": null
+    },
+    {
+      "file": "vortex_manifest_builder.py",
+      "path": "/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_manifest_builder.py",
+      "exists": true,
+      "size_bytes": 3346,
+      "sha256": "ade46bcdd5bbb973b7ffff0511bffe33f6362948db4bdabf43376b1bcd56b71b"
+    },
+    {
+      "file": "vortex_strict_auth_guard.py",
+      "path": "/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_strict_auth_guard.py",
+      "exists": true,
+      "size_bytes": 1270,
+      "sha256": "847d3b379726cf352e6896e3bc270adf46989f7a842dd1291d06ad46cc4a48b2"
+    },
+    {
+      "file": "vortex_export_bundle.py",
+      "path": "/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_export_bundle.py",
+      "exists": true,
+      "size_bytes": 3314,
+      "sha256": "24414d07ca08b2c680e59d8a3d8eb0fd2c1a2574c4ca99beee5ee46a2d2ce0f2"
+    },
+    {
+      "file": "run_vortex_pipeline.sh",
+      "path": "/data/data/com.termux/files/usr/opt/sistema_comercial/run_vortex_pipeline.sh",
+      "exists": true,
+      "size_bytes": 1283,
+      "sha256": "aa2cb8f247e15656bf505490e6efdf06534bc11fbbb4e35acf6ff701785ace52"
+    },
+    {
+      "file": "vortex_commercial_brief.md",
+      "path": "/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_commercial_brief.md",
+      "exists": true,
+      "size_bytes": 435,
+      "sha256": "5af3d43b5d090a34b8de39be337dc62cbce77d1b2e1b8f340e21f002b4a4694c"
+    },
+    {
+      "file": "vortex_executive_report.html",
+      "path": "/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_executive_report.html",
+      "exists": true,
+      "size_bytes": 1888,
+      "sha256": "cb9a738e903a67846c1b72e3729ecb9dbaae2f4e8eec4ba09d45f43184ebf22f"
+    }
+  ],
+  "recommended_git_commands": [
+    "git status",
+    "git add *.py *.sh *.md *.html",
+    "git commit -m \"feat(v): pipeline, auth guard, risk weights e html report\"",
+    "git push origin HEAD"
+  ]
+}

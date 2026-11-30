@@ -1,0 +1,12 @@
+{
+  "origem": "Termux_Xiaomi_Redmi_A3x",
+  "destino": "Google_Colab_Nivel_2_AEO",
+  "exportado_em_utc": "2026-11-19T11:48:01.244171+00:00",
+  "estados_ativos": [
+    {
+      "vetor": "CICLO_06_TELEMETRIA_COLAB_HACKING_ETICO",
+      "timestamp": "2026-11-19 11:48:00"
+    }
+  ],
+  "dados_osint_para_correlacao": []
+}

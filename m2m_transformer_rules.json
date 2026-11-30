@@ -1,0 +1,15 @@
+{
+  "origem_ml": "GOOGLE_COLAB_AEO_TRANSFORMER",
+  "destino_execucao": "TERMUX_M2M_T_LOCAL",
+  "regras_mutacao_prioritarias": [
+    "leet_basico",
+    "ano_atual",
+    "sufixo_simbolo"
+  ],
+  "alvos_auditoria_prioritarios": [
+    "kdf_fraco_md5_sha1",
+    "permissao_arquivo_aberta",
+    "exposicao_token_em_disco"
+  ],
+  "limite_inferencia_local_ms": 250
+}

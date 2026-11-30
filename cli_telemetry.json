@@ -1,0 +1,12 @@
+{
+  "sistema": "Vortex v4.1",
+  "modulo": "Gemini_CLI_Agent",
+  "timestamp_utc": "2026-11-24T23:32:52Z",
+  "hardware": {
+    "modelo": "24044RN32L",
+    "android": "16",
+    "ram_livre": "55Mi",
+    "armazenamento_livre": "2.5G"
+  },
+  "status": "OPERACIONAL"
+}

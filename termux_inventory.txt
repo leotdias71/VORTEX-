@@ -1,0 +1,137 @@
+=== DF ===
+Filesystem       Size Used Avail Use% Mounted on
+/dev/block/dm-58  50G  49G  1.1G  98% /data/misc/profiles/ref/com.termux
+=== PASTAS EM $PREFIX/opt/sistema_comercial ===
+6.0G	/data/data/com.termux/files/usr/opt/sistema_comercial
+2.9G	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/objects
+2.9G	/data/data/com.termux/files/usr/opt/sistema_comercial/.git
+2.1G	/data/data/com.termux/files/usr/opt/sistema_comercial/backups
+1010M	/data/data/com.termux/files/usr/opt/sistema_comercial/provas_digitais
+40M	/data/data/com.termux/files/usr/opt/sistema_comercial/bff-service/node_modules
+40M	/data/data/com.termux/files/usr/opt/sistema_comercial/bff-service
+5.8M	/data/data/com.termux/files/usr/opt/sistema_comercial/repos/app-store-compliance
+5.8M	/data/data/com.termux/files/usr/opt/sistema_comercial/repos
+444K	/data/data/com.termux/files/usr/opt/sistema_comercial/data
+340K	/data/data/com.termux/files/usr/opt/sistema_comercial/bin
+80K	/data/data/com.termux/files/usr/opt/sistema_comercial/logs
+68K	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/hooks
+48K	/data/data/com.termux/files/usr/opt/sistema_comercial/governanca_integridade
+44K	/data/data/com.termux/files/usr/opt/sistema_comercial/db
+39K	/data/data/com.termux/files/usr/opt/sistema_comercial/src
+36K	/data/data/com.termux/files/usr/opt/sistema_comercial/__pycache__
+32K	/data/data/com.termux/files/usr/opt/sistema_comercial/states
+32K	/data/data/com.termux/files/usr/opt/sistema_comercial/modulos
+28K	/data/data/com.termux/files/usr/opt/sistema_comercial/archive
+22K	/data/data/com.termux/files/usr/opt/sistema_comercial/kernel_wifi
+20K	/data/data/com.termux/files/usr/opt/sistema_comercial/https_server
+19K	/data/data/com.termux/files/usr/opt/sistema_comercial/lab_auditoria
+19K	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/logs
+16K	/data/data/com.termux/files/usr/opt/sistema_comercial/resumo_executivo
+16K	/data/data/com.termux/files/usr/opt/sistema_comercial/postura_defensiva
+16K	/data/data/com.termux/files/usr/opt/sistema_comercial/cyber_defenders
+16K	/data/data/com.termux/files/usr/opt/sistema_comercial/config
+15K	/data/data/com.termux/files/usr/opt/sistema_comercial/snapshots
+15K	/data/data/com.termux/files/usr/opt/sistema_comercial/kernel_wifi/$PREFIX
+14K	/data/data/com.termux/files/usr/opt/sistema_comercial/nivel_3_ramos
+12K	/data/data/com.termux/files/usr/opt/sistema_comercial/src/agentes_perpetuos
+12K	/data/data/com.termux/files/usr/opt/sistema_comercial/snapshots/snap_20261120T213041Z_1795210241
+12K	/data/data/com.termux/files/usr/opt/sistema_comercial/scripts
+12K	/data/data/com.termux/files/usr/opt/sistema_comercial/lab_auditoria/alvo_simulado
+12K	/data/data/com.termux/files/usr/opt/sistema_comercial/eco_vortex_replica_bloco10
+11K	/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_buffers
+11K	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/refs
+7.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/scans
+7.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/reports
+7.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/process_tuning
+7.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/nivel_4_raiz
+7.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/matrix
+7.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/daemon
+7.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/bridge
+7.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/bff-service/src
+7.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/autonomic_core
+7.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/info
+7.0K	/data/data/com.termux/files/usr/opt/sistema_comercial/nivel_2_execucao
+7.0K	/data/data/com.termux/files/usr/opt/sistema_comercial/nivel_1_folhas
+7.0K	/data/data/com.termux/files/usr/opt/sistema_comercial/lfs_build
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_eco_tree
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_buffers/raw
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/vortex_buffers/filtered
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/shorts
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/sandbox_vortex
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/recon_logs
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/processed
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/nivel_3_ramos/apdve_diagnostico
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/nivel_3_ramos/aostj_seguranca
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/nivel_3_ramos/ac_contexto
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/nivel_2_execucao/aeo_operacional
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/nivel_1_folhas/ara_auditoria
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/network_core
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/models
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/lfs_build/logs
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/laudos
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/kernel_tuning
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/incoming
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/exploits
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/context_cache
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/cache
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/backup_logs
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/audit_pass
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/audit_logs
+3.5K	/data/data/com.termux/files/usr/opt/sistema_comercial/audit
+=== TOP 15 ARQUIVOS EM $PREFIX/opt/sistema_comercial ===
+2.1G	/data/data/com.termux/files/usr/opt/sistema_comercial/backups/vortex_backup_20261106_082833.tar.zst
+2.1G	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/objects/pack/pack-b3033d7c37de6d6fa6b14c52beecb8e6eb841bb0.pack
+105M	/data/data/com.termux/files/usr/opt/sistema_comercial/provas_digitais/gemini_generated_audio_overview_92e9d09d_estabilizado.wav.zst
+105M	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/objects/79/6c123833b281c16c79a096dae9dce17ec88a78
+96M	/data/data/com.termux/files/usr/opt/sistema_comercial/provas_digitais/gemini_generated_audio_overview_a88ef9b2_estabilizado.wav.zst
+96M	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/objects/4e/d642875d9160e4d9655ede1cf799a2de6a0d40
+94M	/data/data/com.termux/files/usr/opt/sistema_comercial/provas_digitais/gemini_generated_audio_overview_8fc00422_estabilizado.wav.zst
+94M	/data/data/com.termux/files/usr/opt/sistema_comercial/provas_digitais/gemini_generated_audio_overview_331c6e75_estabilizado.wav.zst
+94M	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/objects/c4/a7069a40bd793adb6e19754a06c47540c22e4b
+94M	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/objects/44/b96d88743698a67afa617f48b20ef97cd20ea8
+91M	/data/data/com.termux/files/usr/opt/sistema_comercial/provas_digitais/gemini_generated_audio_overview_e9714ff4_estabilizado.wav.zst
+91M	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/objects/b6/af1fde529657ca09e6f1ea9b80c7703d27be2a
+90M	/data/data/com.termux/files/usr/opt/sistema_comercial/provas_digitais/Senar-Na_FIC_Credito-Rural_UGA_M2_estabilizado.wav.zst
+90M	/data/data/com.termux/files/usr/opt/sistema_comercial/.git/objects/5e/df994007f717005f0724cbe716b8248c7697cc
+89M	/data/data/com.termux/files/usr/opt/sistema_comercial/provas_digitais/gemini_generated_audio_overview_6af02ef0_estabilizado.wav.zst
+=== PACOTES INSTALADOS (PKG) ===
+Listing...
+abseil-cpp/stable,now 20250814.1 aarch64 [installed,automatic]
+adwaita-icon-theme-legacy/x11,now 46.2-1 all [installed,automatic]
+adwaita-icon-theme/x11,now 50.0 all [installed,automatic]
+alsa-lib/stable,now 1.2.16.1 aarch64 [installed,automatic]
+alsa-plugins/stable,now 1.2.12-1 aarch64 [installed,automatic]
+android-tools/stable,now 35.0.2-7 aarch64 [installed]
+apt/stable,now 3.1.15 aarch64 [installed]
+at-spi2-core/stable,now 2.60.4 aarch64 [installed,automatic]
+attr/stable,now 2.5.2-1 aarch64 [installed,automatic]
+autoconf/stable,now 2.73 all [installed,automatic]
+automake/stable,now 1.18.1 all [installed,automatic]
+bash/stable,now 5.3.9 aarch64 [installed]
+bat/stable,now 0.26.1-1 aarch64 [installed]
+bc/stable,now 1.08.2-1 aarch64 [installed,automatic]
+binutils/stable,now 2.46.0-3 aarch64 [installed]
+bison/stable,now 3.8.2-4 aarch64 [installed,automatic]
+brotli/stable,now 1.2.0 aarch64 [installed,automatic]
+build-essential/stable,now 4.1 all [installed]
+c-ares/stable,now 1.34.6 aarch64 [installed,automatic]
+ca-certificates-java/stable,now 1:2026.05.14 all [installed,automatic]
+ca-certificates/stable,now 1:2026.05.14 all [installed]
+clang/stable,now 21.1.8-2 aarch64 [installed]
+cloudflared/stable,now 2026.6.1 aarch64 [installed]
+cmake/stable,now 4.3.4 aarch64 [installed,automatic]
+cmocka/stable,now 2.0.2 aarch64 [installed,automatic]
+command-not-found/stable,now 3.4.1-15 aarch64 [installed]
+coreutils/stable,now 9.11-1 aarch64 [installed]
+cronie/stable,now 1.7.2-4 aarch64 [installed]
+cups/stable,now 2.4.19 aarch64 [installed]
+curl/stable,now 8.21.0 aarch64 [installed]
+dash/stable,now 0.5.12-2 aarch64 [installed]
+dbus/stable,now 1.16.2-3 aarch64 [installed,automatic]
+debianutils/stable,now 5.23.2-1 aarch64 [installed]
+desktop-file-utils/x11,now 0.28-3 aarch64 [installed,automatic]
+diffutils/stable,now 3.12-2 aarch64 [installed]
+djvulibre/stable,now 3.5.30 aarch64 [installed]
+dnsutils/stable,now 9.20.24 aarch64 [installed]
+dos2unix/stable,now 7.5.6 aarch64 [installed]
+dpkg/stable,now 1.22.6-5 aarch64 [installed]

@@ -1,0 +1,4 @@
+{"id":"AUD-001","modulo":"AC","escopo":"local_termux","status":"ativo","integridade":"sha256_ok"}
+{"id":"AUD-001","modulo":"AC","escopo":"local_termux","status":"ativo","integridade":"sha256_ok"}
+{"id":"AUD-002","modulo":"APDVE","escopo":"diagnostico","status":"ok","integridade":"sha256_ok"}
+{"id":"AUD-003","modulo":"AOSTJ","escopo":"persistencia_atomica","status":"ok","integridade":"sha256_ok"}

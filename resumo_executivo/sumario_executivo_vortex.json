@@ -1,0 +1,10 @@
+{
+  "sistema": "VORTEX",
+  "versao": "4.1",
+  "gerado_em_utc": "2026-11-21T02:49:38.403564+00:00",
+  "blocos_referenciados": "1_a_10",
+  "status_apdve": "NAO_EXECUTADO",
+  "status_postura_defensiva": "ATENCAO_REQUER_REVISAO",
+  "ultimo_parecer_bloco10": "/data/data/com.termux/files/usr/opt/sistema_comercial/eco_vortex_replica_bloco10/parecer_replica_e_postmortem_bloco10.json",
+  "ultimo_parecer_postura": "/data/data/com.termux/files/usr/opt/sistema_comercial/postura_defensiva/parecer_postura_defensiva.json"
+}

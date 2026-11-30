@@ -1,0 +1,73 @@
+{
+  "vortex_version": "4.2",
+  "exported_at": 1794833804.89,
+  "threshold": 0.7,
+  "decay": 0.015,
+  "autonomic_n0": {
+    "status": "HOMEOSTASIS_OK",
+    "ram_used_pct": 77.82,
+    "ram_available_mb": 622.3,
+    "disk_free_mb": 1530.1,
+    "cpu_load_1m": 13.37,
+    "reflex_actions": [],
+    "timestamp": 1794833804.87
+  },
+  "neural_routing": [
+    {
+      "source": "TERMUX_AHA_N0",
+      "target": "TERMUX_AC",
+      "weight": 0.9381,
+      "active": true,
+      "priority_tier": 1,
+      "last_fired": 1794833804.83
+    },
+    {
+      "source": "TERMUX_ARA",
+      "target": "GEMINI_ROOT",
+      "weight": 0.65,
+      "active": true,
+      "priority_tier": 2,
+      "last_fired": 1794830858.66
+    },
+    {
+      "source": "TERMUX_ARA",
+      "target": "TERMUX_APDVE",
+      "weight": 0.65,
+      "active": true,
+      "priority_tier": 2,
+      "last_fired": 1794830947.26
+    },
+    {
+      "source": "TERMUX_APDVE",
+      "target": "GEMINI_ROOT",
+      "weight": 0.65,
+      "active": true,
+      "priority_tier": 2,
+      "last_fired": 1794830947.29
+    },
+    {
+      "source": "TERMUX_AOSTJ",
+      "target": "TERMUX_AC",
+      "weight": 0.65,
+      "active": true,
+      "priority_tier": 2,
+      "last_fired": 1794830947.31
+    },
+    {
+      "source": "GEMINI_AMAE_N5",
+      "target": "GEMINI_ROOT",
+      "weight": 0.65,
+      "active": true,
+      "priority_tier": 2,
+      "last_fired": 1794831329.13
+    },
+    {
+      "source": "TERMUX_AC",
+      "target": "COLAB_AEO",
+      "weight": 0.5,
+      "active": false,
+      "priority_tier": 3,
+      "last_fired": 1794830947.3
+    }
+  ]
+}
