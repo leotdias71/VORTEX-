@@ -1412,5 +1412,168 @@
     ],
     "missing_binaries": [],
     "status": "READY"
+  },
+  "modules": {
+    "silicio_mpu_emulador": {
+      "updated_at": "2026-11-30T23:27:17-0300",
+      "spec": {
+        "clone_id": "1c11cc997c857be1",
+        "model_id": "Qwen3.8-27B-Larry-1bit",
+        "params_billions": 27.0,
+        "original_size_gb": 55.6,
+        "quant_bits": 1.0,
+        "compiled_size_gb": 3.48,
+        "compression_ratio": 15.98,
+        "emulated_tokens_per_sec": 20000.0,
+        "emulated_ms_per_token": 0.05,
+        "mode": "STATIC_WEIGHTS_RESIDENT_EMULATION",
+        "last_emulation": {
+          "tokens_generated": 64,
+          "wall_time_s": 0.00929,
+          "checksum": 0.019316
+        }
+      }
+    }
+  },
+  "wbe_module": {
+    "active_clone": "/data/data/com.termux/files/usr/opt/sistema_comercial/wbe_clones/clone_30b3f62bdb8b.json",
+    "clone_sha256": "30b3f62bdb8bb2a0299fe656098a26ffeabd28bc1f9da6d4b3314da3044c1b8f",
+    "total_agents": 9,
+    "new_agents": [
+      "ACV",
+      "AECL",
+      "ACSE",
+      "ATSP"
+    ],
+    "last_fidelity": 0.975,
+    "updated_at": "2026-12-03T10:52:03.276180+00:00"
+  },
+  "agents": {
+    "content_strategist": {
+      "level": "N2_COLAB_N4_GEMINI",
+      "channels": [
+        "instagram",
+        "reels",
+        "x",
+        "linkedin",
+        "newsletter"
+      ],
+      "hitl_required": true,
+      "status": "ready",
+      "last_fanout": {
+        "topic": "Arquitetura Multiagente Vortex",
+        "generated_at": "2026-12-04T19:41:44.394680+00:00",
+        "status": "pending_hitl_approval",
+        "channels": {
+          "reels": "[GANCHO 3s] Quatro agentes de IA podem operar conteudo, caixa de entrada, prospecao e suporte com aprovacao humana.\n[DESENVOLVIMENTO] Quatro agentes de IA podem operar conteudo, caixa de entrada, prospecao e suporte com aprovacao humana.\n[CTA] Comente para receber o guia.",
+          "instagram_carousel": [
+            "Slide 1: Arquitetura Multiagente Vortex",
+            "Slide 2: Quatro agentes de IA podem operar conteudo, caixa de entrada, prospecao e suporte com aprovacao humana.",
+            "Slide 3: Aplicacao pratica."
+          ],
+          "x_thread": [
+            "1/ Arquitetura Multiagente Vortex: Quatro agentes de IA podem operar conteudo, caixa de entrada, prospecao e suporte com aprovacao humana.",
+            "2/ Resumo tecnico: Quatro agentes de IA podem operar conteudo, caixa de entrada, prospecao e suporte com aprovacao humana."
+          ],
+          "linkedin": "Arquitetura Multiagente Vortex\n\nQuatro agentes de IA podem operar conteudo, caixa de entrada, prospecao e suporte com aprovacao humana.\n\nQual ponto voce aplicaria hoje?",
+          "newsletter": "Assunto: Arquitetura Multiagente Vortex\n\nQuatro agentes de IA podem operar conteudo, caixa de entrada, prospecao e suporte com aprovacao humana."
+        }
+      }
+    },
+    "inbox_agent": {
+      "level": "N3_TERMUX",
+      "schedule": "08:00",
+      "buckets": [
+        "needs_you",
+        "draft_it",
+        "read_later",
+        "ignore"
+      ],
+      "hitl_required": true,
+      "status": "ready"
+    },
+    "lead_agent": {
+      "level": "N3_TERMUX",
+      "schedule": "morning_daily",
+      "dedup_index": [
+        "0c77499f4e527265a2a0c83858406f3ded9673a5c0252037b8d2638dcca46a8b"
+      ],
+      "hitl_required": true,
+      "status": "ready",
+      "audits": [
+        {
+          "audit": {
+            "url": "https://exemplo-local.com.br",
+            "hostname": "exemplo-local.com.br",
+            "status_code": 200,
+            "ttfb_ms": 3100.0,
+            "findings": [
+              "Ausencia de meta viewport mobile."
+            ]
+          },
+          "draft": "Ola, equipe. Identifiquei ausencia de meta viewport mobile em exemplo-local.com.br.",
+          "voice_check": {
+            "sentences": 4,
+            "avg_words": 3.0,
+            "forbidden_hits": [],
+            "voice_approved": true
+          },
+          "status": "pending_hitl_approval"
+        }
+      ]
+    },
+    "support_rep": {
+      "level": "N3_TERMUX_N4_GEMINI",
+      "mode": "24_7_realtime",
+      "hitl_required": false,
+      "status": "ready",
+      "logs": [
+        {
+          "query": "Qual o prazo de implementacao e horario?",
+          "reply": "A implementacao inicial dos modulos leva de 3 a 7 dias uteis apos a aprovacao do escopo.",
+          "score": 0.333,
+          "escalated": false,
+          "at": "2026-12-04T19:32:45.970470+00:00"
+        }
+      ]
+    }
+  },
+  "last_sync": "2026-12-04T19:57:10.273917+00:00",
+  "voice_profile": {
+    "max_avg_sentence_words": 22,
+    "preferred_tone": "direto_tecnico_consultivo",
+    "forbidden_phrases": [
+      "espero que este e-mail o encontre bem",
+      "sinergia",
+      "alavancar resultados",
+      "solucao holistica",
+      "prezado cliente"
+    ]
+  },
+  "support_kb": [
+    {
+      "id": "horario",
+      "q": "horario funcionamento atendimento segunda sexta",
+      "a": "Nosso atendimento funciona de segunda a sexta, das 08h as 18h. Voce pode deixar sua duvida aqui a qualquer hora."
+    },
+    {
+      "id": "orcamento",
+      "q": "preco valor orcamento servico plano",
+      "a": "Os valores variam conforme o escopo tecnico. Envie seu dominio ou necessidade para prepararmos uma proposta objetiva."
+    },
+    {
+      "id": "prazo",
+      "q": "prazo entrega tempo implementacao",
+      "a": "A implementacao inicial dos modulos leva de 3 a 7 dias uteis apos a aprovacao do escopo."
+    }
+  ],
+  "orchestrator": {
+    "last_audit": {
+      "vortex_agents_clone.py": "OK",
+      "vortex_voice_auditor.py": "OK",
+      "vortex_support_daemon.py": "OK",
+      "vortex_content_colab.py": "OK",
+      "vortex_orchestrator.py": "OK"
+    }
   }
 }
