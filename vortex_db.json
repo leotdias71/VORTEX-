@@ -1575,5 +1575,65 @@
       "vortex_content_colab.py": "OK",
       "vortex_orchestrator.py": "OK"
     }
+  },
+  "eventos_barramento_consumidos": [
+    {
+      "timestamp_epoch": 1795884598,
+      "comando": "S",
+      "entregue_fifo_direto": false,
+      "fallback_fila_jsonl": "/data/data/com.termux/files/usr/opt/sistema_comercial/fila_comandos_vortex.jsonl",
+      "comando_normalizado": "S",
+      "comando_reconhecido": true,
+      "consumido_em_epoch": 1796417018,
+      "linha_origem": 1
+    }
+  ],
+  "ultimo_consumo_fila_epoch": 1796417018,
+  "total_eventos_consumidos_ultimo_ciclo": 1,
+  "atualizado_em": 1796417584,
+  "inventario_modulos": {
+    "arquivo_inventario": "/data/data/com.termux/files/usr/opt/sistema_comercial/inventario_modulos_vortex.json",
+    "sha256_inventario": "7d8a0e58383ec2675ad156551f63109d5f5b92f237b257376005cce500fd3a5a",
+    "total_modulos_py": 201,
+    "atualizado_em": 1796417584
+  },
+  "forensic_state": {
+    "version": "4.1-forensic",
+    "updated_at": "2026-12-06T19:54:19Z",
+    "volatility_order": [
+      "cache_regs",
+      "ram",
+      "network_state",
+      "processes",
+      "disk"
+    ],
+    "chain_of_custody": [
+      {
+        "artifact": "volatile_20261206_203039.txt",
+        "sha256": "0603d807229b5eec37b9cded900f0b4c0d4cd0c7b7d17f871c78bf4fae824496",
+        "role": "First_Responder_RFC3227",
+        "magic_hits": [],
+        "timestamp": "2026-12-06T20:30:39Z"
+      },
+      {
+        "artifact": "volatile_20261206_204305.txt",
+        "sha256": "5df273b50493e56f10c3363fae1073f4c1ff95f950b87fbe199df9a95ba3ff5f",
+        "role": "First_Responder_RFC3227",
+        "magic_hits": [],
+        "timestamp": "2026-12-06T20:43:05Z"
+      }
+    ],
+    "heisenberg_log": [
+      {
+        "action": "volatile_snapshot_rfc3227",
+        "target": "/data/data/com.termux/files/usr/opt/sistema_comercial/forensics/evidencias/volatile_20261206_203039.txt",
+        "timestamp": "2026-12-06T20:30:39Z"
+      },
+      {
+        "action": "volatile_snapshot_rfc3227",
+        "target": "/data/data/com.termux/files/usr/opt/sistema_comercial/forensics/evidencias/volatile_20261206_204305.txt",
+        "timestamp": "2026-12-06T20:43:05Z"
+      }
+    ]
   }
 }
