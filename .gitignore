@@ -6,3 +6,7 @@ secrets*.json
 token*.json
 __pycache__/
 *.pyc
+backups/
+provas_digitais/
+*.tar.zst
+*.wav.zst
