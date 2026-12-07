@@ -1621,6 +1621,13 @@
         "role": "First_Responder_RFC3227",
         "magic_hits": [],
         "timestamp": "2026-12-06T20:43:05Z"
+      },
+      {
+        "artifact": "volatile_20261207_011918.txt",
+        "sha256": "88731f0860cf91623047cd711a5f506cd9e93e1adaf64fea9f1ec9bc63debf44",
+        "role": "First_Responder_RFC3227",
+        "magic_hits": [],
+        "timestamp": "2026-12-07T01:19:18Z"
       }
     ],
     "heisenberg_log": [
@@ -1633,6 +1640,25 @@
         "action": "volatile_snapshot_rfc3227",
         "target": "/data/data/com.termux/files/usr/opt/sistema_comercial/forensics/evidencias/volatile_20261206_204305.txt",
         "timestamp": "2026-12-06T20:43:05Z"
+      },
+      {
+        "action": "volatile_snapshot_rfc3227",
+        "target": "/data/data/com.termux/files/usr/opt/sistema_comercial/forensics/evidencias/volatile_20261207_011918.txt",
+        "timestamp": "2026-12-07T01:19:18Z"
+      },
+      {
+        "action": "static_intent_scan",
+        "target": "/data/data/com.termux/files/usr/opt/sistema_comercial/forensics/evidencias/volatile_20261206_204305.txt",
+        "timestamp": "2026-12-07T01:19:19Z"
+      }
+    ],
+    "intent_analyses": [
+      {
+        "file": "volatile_20261206_204305.txt",
+        "sha256": "5df273b50493e56f10c3363fae1073f4c1ff95f950b87fbe199df9a95ba3ff5f",
+        "verdict": "NEUTRO_SEM_MATCH",
+        "hits": {},
+        "timestamp": "2026-12-07T01:19:19Z"
       }
     ]
   }
