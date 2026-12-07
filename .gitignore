@@ -11,3 +11,11 @@ provas_digitais/
 *.tar.zst
 *.wav.zst
 .env*
+backups/
+provas_digitais/
+*.tar.zst
+*.wav.zst
+backups/
+provas_digitais/
+*.tar.zst
+*.wav.zst
