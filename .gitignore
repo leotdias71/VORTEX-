@@ -19,3 +19,4 @@ backups/
 provas_digitais/
 *.tar.zst
 *.wav.zst
+.env*
